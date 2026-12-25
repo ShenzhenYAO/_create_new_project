@@ -8,7 +8,7 @@ run `batch_files\make_venv.bat`
 
 #### update pip, and install 
 python -m pip install --upgrade pip
-pip install --upgrade nbformat ipynbname ipywidgets jupyter
+pip install --upgrade nbformat ipynbname ipywidgets jupyter ipykernel pyzmq jupyter_client
 
 ### in wsl, use existing venv
 avoid creating new venv to save space, run the following to activate venv1:
